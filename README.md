@@ -352,4 +352,6 @@ Per i dati del catalogo e i materiali di terze parti, consulta [DATA_NOTICE.md](
 
 ## Author
 
-Creato da [Luca Lullo](https://github.com/lucalullo).
+Created by [Luca Lullo](https://github.com/lucalullo).
+
+[Portfolio](https://www.lucalullo.dev/) · [Kaggle](https://www.kaggle.com/lucalullo) · [GitHub](https://github.com/lucalullo)
