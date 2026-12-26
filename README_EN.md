@@ -1,4 +1,9 @@
-# BurOCRazia
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucalullo/burocrazia/main/docs/assets/branding/logo-dark.svg">
+    <img alt="BurOCRazia" src="https://raw.githubusercontent.com/lucalullo/burocrazia/main/docs/assets/branding/logo.png" width="420">
+  </picture>
+</h1>
 
 **Making Italian bureaucracy easier to understand.**
 
@@ -338,8 +343,6 @@ python scripts/benchmark.py --corpus tests/fixtures/benchmark_v2.json --output b
 ```
 
 Recognition changes should preserve the project's cautious behavior and must not reduce `NO_MATCH` rates by simply increasing false positives.
-
-Operational guidance for agents and contributors is available in [AGENTS.md](AGENTS.md).
 
 ## License
 

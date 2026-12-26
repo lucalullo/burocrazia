@@ -1,4 +1,9 @@
-# BurOCRazia
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucalullo/burocrazia/main/docs/assets/branding/logo-dark.svg">
+    <img alt="BurOCRazia" src="https://raw.githubusercontent.com/lucalullo/burocrazia/main/docs/assets/branding/logo.png" width="420">
+  </picture>
+</h1>
 
 **Capire la burocrazia, più chiaramente.**
 
@@ -338,8 +343,6 @@ python scripts/benchmark.py --corpus tests/fixtures/benchmark_v2.json --output b
 ```
 
 Le modifiche al riconoscimento devono mantenere il comportamento prudente del sistema e non ridurre artificialmente i `NO_MATCH` aumentando i falsi positivi.
-
-Le indicazioni operative per gli agenti e i contributori sono in [AGENTS.md](AGENTS.md).
 
 ## License
 
